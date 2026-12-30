@@ -1,0 +1,298 @@
+{
+  "summary": {
+    "naive_last_day": {
+      "mean_cv": 1.44245,
+      "yoy_season": 1.37707,
+      "recent_m1": 1.48643,
+      "public_val": 1.46386
+    },
+    "seasonal_naive_7d": {
+      "mean_cv": 0.8517,
+      "yoy_season": 0.76263,
+      "recent_m1": 0.92278,
+      "public_val": 0.8697
+    },
+    "seasonal_naive_28d": {
+      "mean_cv": 0.80734,
+      "yoy_season": 0.77689,
+      "recent_m1": 0.8074,
+      "public_val": 0.83773
+    },
+    "mean_28d": {
+      "mean_cv": 1.03945,
+      "yoy_season": 0.9386,
+      "recent_m1": 1.09748,
+      "public_val": 1.08227
+    },
+    "weekday_mean_4w": {
+      "mean_cv": 0.68386,
+      "yoy_season": 0.64451,
+      "recent_m1": 0.65465,
+      "public_val": 0.75242
+    }
+  },
+  "detailed": {
+    "yoy_season": {
+      "naive_last_day": {
+        "overall": 1.37707,
+        "by_level": {
+          "L01_Total": 1.52105,
+          "L02_State": 1.42249,
+          "L03_Store": 1.39543,
+          "L04_Category": 1.56792,
+          "L05_Department": 1.53431,
+          "L06_State_Category": 1.4481,
+          "L07_State_Department": 1.42527,
+          "L08_Store_Category": 1.40772,
+          "L09_Store_Department": 1.38451,
+          "L10_Item": 1.18436,
+          "L11_State_Item": 1.13501,
+          "L12_Store_Item": 1.09871
+        }
+      },
+      "seasonal_naive_7d": {
+        "overall": 0.76263,
+        "by_level": {
+          "L01_Total": 0.57906,
+          "L02_State": 0.59032,
+          "L03_Store": 0.65938,
+          "L04_Category": 0.62207,
+          "L05_Department": 0.66482,
+          "L06_State_Category": 0.65563,
+          "L07_State_Department": 0.70473,
+          "L08_Store_Category": 0.73759,
+          "L09_Store_Department": 0.79133,
+          "L10_Item": 1.03601,
+          "L11_State_Item": 1.05029,
+          "L12_Store_Item": 1.06029
+        }
+      },
+      "seasonal_naive_28d": {
+        "overall": 0.77689,
+        "by_level": {
+          "L01_Total": 0.54681,
+          "L02_State": 0.56896,
+          "L03_Store": 0.65228,
+          "L04_Category": 0.5887,
+          "L05_Department": 0.66316,
+          "L06_State_Category": 0.64026,
+          "L07_State_Department": 0.71345,
+          "L08_Store_Category": 0.73768,
+          "L09_Store_Department": 0.81439,
+          "L10_Item": 1.13417,
+          "L11_State_Item": 1.13086,
+          "L12_Store_Item": 1.13201
+        }
+      },
+      "mean_28d": {
+        "overall": 0.9386,
+        "by_level": {
+          "L01_Total": 0.98546,
+          "L02_State": 0.93204,
+          "L03_Store": 0.92881,
+          "L04_Category": 0.99956,
+          "L05_Department": 1.00799,
+          "L06_State_Category": 0.94954,
+          "L07_State_Department": 0.9527,
+          "L08_Store_Category": 0.93559,
+          "L09_Store_Department": 0.93556,
+          "L10_Item": 0.92855,
+          "L11_State_Item": 0.87339,
+          "L12_Store_Item": 0.83403
+        }
+      },
+      "weekday_mean_4w": {
+        "overall": 0.64451,
+        "by_level": {
+          "L01_Total": 0.47715,
+          "L02_State": 0.49163,
+          "L03_Store": 0.55925,
+          "L04_Category": 0.52453,
+          "L05_Department": 0.55307,
+          "L06_State_Category": 0.55764,
+          "L07_State_Department": 0.59157,
+          "L08_Store_Category": 0.62424,
+          "L09_Store_Department": 0.66781,
+          "L10_Item": 0.90344,
+          "L11_State_Item": 0.89647,
+          "L12_Store_Item": 0.88729
+        }
+      }
+    },
+    "recent_m1": {
+      "naive_last_day": {
+        "overall": 1.48643,
+        "by_level": {
+          "L01_Total": 1.38427,
+          "L02_State": 1.60893,
+          "L03_Store": 1.63225,
+          "L04_Category": 1.4183,
+          "L05_Department": 1.59388,
+          "L06_State_Category": 1.57193,
+          "L07_State_Department": 1.63588,
+          "L08_Store_Category": 1.62975,
+          "L09_Store_Department": 1.68079,
+          "L10_Item": 1.26993,
+          "L11_State_Item": 1.23607,
+          "L12_Store_Item": 1.17518
+        }
+      },
+      "seasonal_naive_7d": {
+        "overall": 0.92278,
+        "by_level": {
+          "L01_Total": 0.66768,
+          "L02_State": 0.72448,
+          "L03_Store": 0.82518,
+          "L04_Category": 0.75425,
+          "L05_Department": 0.97382,
+          "L06_State_Category": 0.83472,
+          "L07_State_Department": 0.98439,
+          "L08_Store_Category": 0.92051,
+          "L09_Store_Department": 1.02896,
+          "L10_Item": 1.11427,
+          "L11_State_Item": 1.11921,
+          "L12_Store_Item": 1.12589
+        }
+      },
+      "seasonal_naive_28d": {
+        "overall": 0.8074,
+        "by_level": {
+          "L01_Total": 0.52079,
+          "L02_State": 0.61218,
+          "L03_Store": 0.73047,
+          "L04_Category": 0.58865,
+          "L05_Department": 0.66891,
+          "L06_State_Category": 0.68953,
+          "L07_State_Department": 0.75725,
+          "L08_Store_Category": 0.80662,
+          "L09_Store_Department": 0.87433,
+          "L10_Item": 1.12615,
+          "L11_State_Item": 1.14963,
+          "L12_Store_Item": 1.1643
+        }
+      },
+      "mean_28d": {
+        "overall": 1.09748,
+        "by_level": {
+          "L01_Total": 1.20011,
+          "L02_State": 1.15134,
+          "L03_Store": 1.11884,
+          "L04_Category": 1.19381,
+          "L05_Department": 1.23039,
+          "L06_State_Category": 1.14571,
+          "L07_State_Department": 1.16897,
+          "L08_Store_Category": 1.11108,
+          "L09_Store_Department": 1.11306,
+          "L10_Item": 0.95494,
+          "L11_State_Item": 0.91063,
+          "L12_Store_Item": 0.87093
+        }
+      },
+      "weekday_mean_4w": {
+        "overall": 0.65465,
+        "by_level": {
+          "L01_Total": 0.4431,
+          "L02_State": 0.48778,
+          "L03_Store": 0.56336,
+          "L04_Category": 0.50887,
+          "L05_Department": 0.59321,
+          "L06_State_Category": 0.56323,
+          "L07_State_Department": 0.634,
+          "L08_Store_Category": 0.63915,
+          "L09_Store_Department": 0.70544,
+          "L10_Item": 0.89191,
+          "L11_State_Item": 0.90963,
+          "L12_Store_Item": 0.9161
+        }
+      }
+    },
+    "public_val": {
+      "naive_last_day": {
+        "overall": 1.46386,
+        "by_level": {
+          "L01_Total": 1.48788,
+          "L02_State": 1.51716,
+          "L03_Store": 1.53457,
+          "L04_Category": 1.51998,
+          "L05_Department": 1.60555,
+          "L06_State_Category": 1.54047,
+          "L07_State_Department": 1.61428,
+          "L08_Store_Category": 1.53877,
+          "L09_Store_Department": 1.56159,
+          "L10_Item": 1.2708,
+          "L11_State_Item": 1.21071,
+          "L12_Store_Item": 1.1645
+        }
+      },
+      "seasonal_naive_7d": {
+        "overall": 0.8697,
+        "by_level": {
+          "L01_Total": 0.75143,
+          "L02_State": 0.7544,
+          "L03_Store": 0.7993,
+          "L04_Category": 0.76205,
+          "L05_Department": 0.81709,
+          "L06_State_Category": 0.78298,
+          "L07_State_Department": 0.83044,
+          "L08_Store_Category": 0.83926,
+          "L09_Store_Department": 0.89186,
+          "L10_Item": 1.03225,
+          "L11_State_Item": 1.07496,
+          "L12_Store_Item": 1.1004
+        }
+      },
+      "seasonal_naive_28d": {
+        "overall": 0.83773,
+        "by_level": {
+          "L01_Total": 0.62889,
+          "L02_State": 0.68915,
+          "L03_Store": 0.74857,
+          "L04_Category": 0.65653,
+          "L05_Department": 0.75728,
+          "L06_State_Category": 0.71905,
+          "L07_State_Department": 0.80416,
+          "L08_Store_Category": 0.79383,
+          "L09_Store_Department": 0.87579,
+          "L10_Item": 1.09411,
+          "L11_State_Item": 1.12864,
+          "L12_Store_Item": 1.1567
+        }
+      },
+      "mean_28d": {
+        "overall": 1.08227,
+        "by_level": {
+          "L01_Total": 1.1571,
+          "L02_State": 1.13107,
+          "L03_Store": 1.12238,
+          "L04_Category": 1.15272,
+          "L05_Department": 1.21117,
+          "L06_State_Category": 1.12584,
+          "L07_State_Department": 1.16399,
+          "L08_Store_Category": 1.09829,
+          "L09_Store_Department": 1.11403,
+          "L10_Item": 0.94355,
+          "L11_State_Item": 0.89908,
+          "L12_Store_Item": 0.86807
+        }
+      },
+      "weekday_mean_4w": {
+        "overall": 0.75242,
+        "by_level": {
+          "L01_Total": 0.60561,
+          "L02_State": 0.64686,
+          "L03_Store": 0.69878,
+          "L04_Category": 0.64273,
+          "L05_Department": 0.72484,
+          "L06_State_Category": 0.68639,
+          "L07_State_Department": 0.75401,
+          "L08_Store_Category": 0.73778,
+          "L09_Store_Department": 0.79911,
+          "L10_Item": 0.90296,
+          "L11_State_Item": 0.9112,
+          "L12_Store_Item": 0.9188
+        }
+      }
+    }
+  },
+  "runtime_seconds": 5.29
+}

@@ -1,0 +1,18 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw dataset & cached artifacts
+m5-forecasting-accuracy/
+data_cache/
+models/
+submissions/*.csv
+!submissions/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

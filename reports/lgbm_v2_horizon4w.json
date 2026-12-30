@@ -1,0 +1,155 @@
+{
+  "model": "per_store_lgbm_tweedie_horizon4w_v2",
+  "train_window_days": 730,
+  "n_features": 61,
+  "params": {
+    "objective": "tweedie",
+    "tweedie_variance_power": 1.1,
+    "metric": "tweedie",
+    "boosting_type": "gbdt",
+    "learning_rate": 0.06,
+    "n_estimators": 360,
+    "num_leaves": 63,
+    "min_child_samples": 100,
+    "subsample": 0.7,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.6,
+    "reg_alpha": 0.5,
+    "reg_lambda": 2.0,
+    "cat_smooth": 20.0,
+    "max_bin": 127,
+    "force_col_wise": true,
+    "n_jobs": -1,
+    "verbose": -1,
+    "random_state": 42
+  },
+  "mean_cv_wrmsse": 0.54949,
+  "folds": {
+    "yoy_season": {
+      "overall": 0.49085,
+      "by_level": {
+        "L01_Total": 0.24311,
+        "L02_State": 0.29968,
+        "L03_Store": 0.38584,
+        "L04_Category": 0.32226,
+        "L05_Department": 0.38592,
+        "L06_State_Category": 0.37898,
+        "L07_State_Department": 0.44273,
+        "L08_Store_Category": 0.46624,
+        "L09_Store_Department": 0.53955,
+        "L10_Item": 0.82306,
+        "L11_State_Item": 0.8078,
+        "L12_Store_Item": 0.79496
+      },
+      "pred_total_units": 1008960.0,
+      "true_total_units": 1035073.0,
+      "volume_bias_pct": -2.52,
+      "weekly": {
+        "W1": {
+          "bias_pct": -1.78,
+          "rmse": 1.9308
+        },
+        "W2": {
+          "bias_pct": -2.78,
+          "rmse": 2.1033
+        },
+        "W3": {
+          "bias_pct": -3.26,
+          "rmse": 2.1064
+        },
+        "W4": {
+          "bias_pct": -2.22,
+          "rmse": 1.96
+        }
+      }
+    },
+    "recent_m1": {
+      "overall": 0.53617,
+      "by_level": {
+        "L01_Total": 0.26443,
+        "L02_State": 0.37708,
+        "L03_Store": 0.47028,
+        "L04_Category": 0.32864,
+        "L05_Department": 0.41232,
+        "L06_State_Category": 0.44096,
+        "L07_State_Department": 0.50731,
+        "L08_Store_Category": 0.5488,
+        "L09_Store_Department": 0.61318,
+        "L10_Item": 0.81507,
+        "L11_State_Item": 0.82767,
+        "L12_Store_Item": 0.82827
+      },
+      "pred_total_units": 1175543.8,
+      "true_total_units": 1183626.0,
+      "volume_bias_pct": -0.68,
+      "weekly": {
+        "W1": {
+          "bias_pct": 1.32,
+          "rmse": 1.9982
+        },
+        "W2": {
+          "bias_pct": -2.53,
+          "rmse": 2.1595
+        },
+        "W3": {
+          "bias_pct": 1.02,
+          "rmse": 2.1044
+        },
+        "W4": {
+          "bias_pct": -2.49,
+          "rmse": 2.0044
+        }
+      }
+    },
+    "public_val": {
+      "overall": 0.62145,
+      "by_level": {
+        "L01_Total": 0.48814,
+        "L02_State": 0.502,
+        "L03_Store": 0.56975,
+        "L04_Category": 0.4953,
+        "L05_Department": 0.54195,
+        "L06_State_Category": 0.52911,
+        "L07_State_Department": 0.57699,
+        "L08_Store_Category": 0.60665,
+        "L09_Store_Department": 0.66769,
+        "L10_Item": 0.8229,
+        "L11_State_Item": 0.82668,
+        "L12_Store_Item": 0.83019
+      },
+      "pred_total_units": 1167105.5,
+      "true_total_units": 1231764.0,
+      "volume_bias_pct": -5.25,
+      "weekly": {
+        "W1": {
+          "bias_pct": -2.57,
+          "rmse": 1.8996
+        },
+        "W2": {
+          "bias_pct": -2.82,
+          "rmse": 2.1865
+        },
+        "W3": {
+          "bias_pct": -8.12,
+          "rmse": 2.2891
+        },
+        "W4": {
+          "bias_pct": -7.21,
+          "rmse": 2.1114
+        }
+      }
+    }
+  },
+  "submission_audit": {
+    "path": "C:\\Users\\Mth13\\Desktop\\M5_Competition_Kaggle\\submissions\\lgbm_v2_horizon4w.csv",
+    "rows": 60980,
+    "cols": 29,
+    "nan_count": 0,
+    "min_pred": 0.00261,
+    "max_pred": 173.82237,
+    "last28_actual_mean_daily_total": 43991.6,
+    "eval_pred_mean_daily_total": 44453.9,
+    "eval_to_last28_ratio": 1.0105
+  },
+  "total_runtime_seconds": 2737.0
+}

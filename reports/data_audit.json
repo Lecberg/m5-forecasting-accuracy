@@ -1,0 +1,130 @@
+{
+  "n_bottom_series": 30490,
+  "n_total_hierarchy_series": 42840,
+  "submission_rows": {
+    "total": 60980,
+    "validation": 30490,
+    "evaluation": 30490
+  },
+  "validation_csv_sample_cols": 1919,
+  "sell_prices_rows": 6841121,
+  "future_price_coverage": {
+    "weeks": [
+      11617,
+      11618,
+      11619,
+      11620,
+      11621
+    ],
+    "present_pairs": 152450,
+    "expected_pairs": 152450,
+    "missing_pairs": 0
+  },
+  "zero_inflation_by_cat": {
+    "FOODS": {
+      "series": 14370,
+      "overall_zero_rate": 0.6177,
+      "post_launch_zero_rate": 0.5218,
+      "mean_daily_sales_last_365d": 1.8318
+    },
+    "HOBBIES": {
+      "series": 5650,
+      "overall_zero_rate": 0.7715,
+      "post_launch_zero_rate": 0.7224,
+      "mean_daily_sales_last_365d": 0.6931
+    },
+    "HOUSEHOLD": {
+      "series": 10470,
+      "overall_zero_rate": 0.716,
+      "post_launch_zero_rate": 0.641,
+      "mean_daily_sales_last_365d": 0.9286
+    }
+  },
+  "revenue_share_last28d_eval": {
+    "by_state": {
+      "CA": 0.4414,
+      "TX": 0.276,
+      "WI": 0.2827
+    },
+    "by_cat": {
+      "FOODS": 0.573,
+      "HOBBIES": 0.129,
+      "HOUSEHOLD": 0.298
+    }
+  },
+  "zero_weight_bottom_series": {
+    "at_d1913": 1587,
+    "at_d1941": 812
+  },
+  "lowest_sales_days": [
+    {
+      "d": "d_697",
+      "date": "2012-12-25",
+      "total_units": 11,
+      "event_1": "Christmas"
+    },
+    {
+      "d": "d_331",
+      "date": "2011-12-25",
+      "total_units": 13,
+      "event_1": "Christmas"
+    },
+    {
+      "d": "d_1792",
+      "date": "2015-12-25",
+      "total_units": 14,
+      "event_1": "Christmas"
+    },
+    {
+      "d": "d_1427",
+      "date": "2014-12-25",
+      "total_units": 20,
+      "event_1": "Christmas"
+    },
+    {
+      "d": "d_1062",
+      "date": "2013-12-25",
+      "total_units": 20,
+      "event_1": "Christmas"
+    },
+    {
+      "d": "d_89",
+      "date": "2011-04-27",
+      "total_units": 17929,
+      "event_1": "nan"
+    }
+  ],
+  "future_eval_events_d1942_d1969": [
+    {
+      "day_num": 1949,
+      "date": "2016-05-30",
+      "event_name_1": "MemorialDay",
+      "event_type_1": "National",
+      "event_name_2": null
+    },
+    {
+      "day_num": 1952,
+      "date": "2016-06-02",
+      "event_name_1": "NBAFinalsStart",
+      "event_type_1": "Sporting",
+      "event_name_2": null
+    },
+    {
+      "day_num": 1957,
+      "date": "2016-06-07",
+      "event_name_1": "Ramadan starts",
+      "event_type_1": "Religious",
+      "event_name_2": null
+    },
+    {
+      "day_num": 1969,
+      "date": "2016-06-19",
+      "event_name_1": "NBAFinalsEnd",
+      "event_type_1": "Sporting",
+      "event_name_2": "Father's day"
+    }
+  ],
+  "wrmsse_all_zeros_public_val": 5.44646,
+  "wrmsse_eval_runtime_ms": 22.5,
+  "audit_total_seconds": 3.37
+}
